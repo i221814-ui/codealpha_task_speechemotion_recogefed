@@ -1,0 +1,2 @@
+# codealpha_task_speechemotion_recogefed
+lakjo[da
